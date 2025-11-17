@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Survey Form</title>
+</head>
+<body>
+  <!-- Page title -->
+  <h1 id="title">Student Feedback Survey</h1>
+
+  <!-- Short explanation -->
+  <p id="description">Help us improve: fill in this quick survey about your learning experience.</p>
+
+  <!-- Survey form -->
+  <form id="survey-form" action="#" method="post" novalidate>
+    <!-- Name field -->
+    <label id="name-label" for="name">Full name</label><br />
+    <input id="name" name="name" type="text" placeholder="Enter your full name" required /><br /><br />
+
+    <!-- Email field -->
+    <label id="email-label" for="email">Email address</label><br />
+    <input id="email" name="email" type="email" placeholder="name@example.com" required /><br /><br />
+
+    <!-- Number field -->
+    <label id="number-label" for="number">Age (years)</label><br />
+    <input id="number" name="age" type="number" placeholder="Enter your age" min="13" max="100" /><br /><br />
+
+    <!-- Select dropdown -->
+    <label for="dropdown">Current program</label><br />
+    <select id="dropdown" name="program">
+      <option value="">Select a program</option>
+      <option value="cse">Computer Science</option>
+      <option value="ece">Electronics</option>
+      <option value="me">Mechanical</option>
+    </select><br /><br />
+
+    <!-- Radio buttons (grouped by name) -->
+    <fieldset>
+      <legend>How satisfied are you?</legend>
+      <input type="radio" id="sat1" name="satisfaction" value="very" />
+      <label for="sat1">Very satisfied</label><br />
+      <input type="radio" id="sat2" name="satisfaction" value="somewhat" />
+      <label for="sat2">Somewhat satisfied</label><br />
+      <input type="radio" id="sat3" name="satisfaction" value="not" />
+      <label for="sat3">Not satisfied</label>
+    </fieldset>
+    <br />
+
+    <!-- Checkboxes -->
+    <fieldset>
+      <legend>Areas of interest
