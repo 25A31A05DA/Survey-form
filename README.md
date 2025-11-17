@@ -3,7 +3,7 @@
 A simple survey/feedback form built using HTML as part of my FreeCodeCamp practice.  
 This project helped me understand form inputs, labels, radio buttons, dropdowns, and basic page structure.
 
-🔗 **Live Demo:** https://25A31A05DA.github.io/survey-form/
+🔗 **Live Demo:** https://25A31A05DA.github.io/Survey-form/
 
 ## Features
 - Clean and simple HTML structure  
